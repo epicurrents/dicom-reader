@@ -36,7 +36,10 @@ export default class DicomImporter extends GenericStudyImporter implements Signa
         ]
         super(SCOPE, [], fileTypeAssocs)
         this._useSAB = useSAB
-        this._getWorkerSubstitute = () => new DicomWorkerSubstitute()
+    }
+
+    protected override _getWorkerSubstitute (): Worker {
+        return new DicomWorkerSubstitute()
     }
 
     /**

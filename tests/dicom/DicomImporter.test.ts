@@ -34,7 +34,6 @@ vi.mock('@epicurrents/core', () => ({
         /* eslint-disable @typescript-eslint/no-explicit-any */
         protected _study: any = { files: [], meta: {} }
         protected _workerOverrides = new Map<string, (() => Worker) | null>()
-        protected _getWorkerSubstitute: (() => Worker) | null = null
         protected _fetchArrayBuffer = vi.fn()
         constructor (
             public name: string,
